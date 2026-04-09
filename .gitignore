@@ -1,0 +1,25 @@
+.git/
+.vscode/
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+.env
+.env.local
+*.log
+dist/
+build/
+.DS_Store
+node_modules/
+
+# Django / Python runtime artifacts
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+
+# Frontend build/cache artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/

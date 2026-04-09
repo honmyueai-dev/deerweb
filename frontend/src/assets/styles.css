@@ -1,0 +1,238 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', 'Noto Sans TC', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background:
+    radial-gradient(circle at top left, rgba(255, 222, 173, 0.85), transparent 28%),
+    radial-gradient(circle at right 20%, rgba(205, 230, 190, 0.9), transparent 22%),
+    linear-gradient(180deg, #fffaf2 0%, #fff4e7 100%);
+  color: #5d3b23;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: transparent;
+}
+
+.app-sider {
+  background: rgba(255, 250, 242, 0.96) !important;
+  border-right: 1px solid rgba(183, 110, 59, 0.12);
+  box-shadow: 8px 0 30px rgba(158, 100, 61, 0.08);
+}
+
+.brand-block {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  min-height: 86px;
+  padding: 18px 18px 12px;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #f7bf82, #d7824a);
+  box-shadow: 0 12px 24px rgba(183, 110, 59, 0.24);
+  font-size: 28px;
+}
+
+.brand-block h2 {
+  margin: 0;
+  font-size: 18px;
+  color: #6a3f21;
+}
+
+.brand-block p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #9a704f;
+}
+
+.app-menu {
+  border-inline-end: 0 !important;
+  background: transparent !important;
+}
+
+.app-menu .ant-menu-item-selected {
+  background: rgba(183, 110, 59, 0.14) !important;
+  color: #8f4f24 !important;
+  font-weight: 600;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 72px;
+  padding: 0 24px;
+  background: rgba(255, 252, 248, 0.92) !important;
+  border-bottom: 1px solid rgba(183, 110, 59, 0.12);
+  box-shadow: 0 8px 24px rgba(145, 94, 58, 0.08);
+}
+
+.topbar-copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.topbar-copy strong {
+  color: #6a3f21;
+}
+
+.topbar-copy span {
+  margin-top: 2px;
+  font-size: 12px;
+  color: #a06f4d;
+}
+
+.topbar-user {
+  display: flex;
+  align-items: center;
+}
+
+.app-content {
+  margin: 20px 16px;
+  padding: 24px;
+  background: transparent !important;
+}
+
+.hero-card {
+  overflow: hidden;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at top right, rgba(255, 255, 255, 0.6), transparent 28%),
+    linear-gradient(135deg, #f7c98f 0%, #f2a768 42%, #d98251 100%);
+  box-shadow: 0 24px 48px rgba(182, 113, 60, 0.22);
+}
+
+.hero-card .ant-card-body {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  padding: 28px;
+}
+
+.hero-copy {
+  max-width: 620px;
+  color: #fff9f3;
+}
+
+.hero-kicker {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 251, 246, 0.18);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.hero-copy h1 {
+  margin: 14px 0 10px;
+  font-size: 40px;
+  line-height: 1.05;
+}
+
+.hero-copy p {
+  margin: 0;
+  max-width: 520px;
+  font-size: 16px;
+  color: rgba(255, 248, 238, 0.96);
+}
+
+.hero-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.hero-chips span {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 248, 241, 0.18);
+  backdrop-filter: blur(8px);
+}
+
+.hero-art {
+  min-width: 180px;
+  text-align: center;
+  color: #fff8ef;
+}
+
+.deer-face {
+  font-size: 88px;
+  line-height: 1;
+  filter: drop-shadow(0 10px 16px rgba(117, 55, 24, 0.22));
+}
+
+.paw-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 12px;
+  font-size: 20px;
+}
+
+.stat-card,
+.info-card {
+  border: 1px solid rgba(183, 110, 59, 0.1);
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(144, 98, 61, 0.08);
+}
+
+.stat-card-deer {
+  background: linear-gradient(180deg, #fff9f4, #fff0e0);
+}
+
+.stat-card-product {
+  background: linear-gradient(180deg, #fffaf0, #fdf0cc);
+}
+
+.stat-card-customer {
+  background: linear-gradient(180deg, #f9fff3, #ebf7da);
+}
+
+.stat-card-sale {
+  background: linear-gradient(180deg, #fff7f0, #ffe5d1);
+}
+
+.info-card {
+  background: rgba(255, 252, 247, 0.88);
+}
+
+@media (max-width: 768px) {
+  .app-header {
+    padding: 0 16px;
+  }
+
+  .hero-card .ant-card-body {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-copy h1 {
+    font-size: 32px;
+  }
+
+  .hero-art {
+    width: 100%;
+    min-width: 0;
+  }
+}
